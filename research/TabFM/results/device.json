@@ -1,0 +1,49 @@
+{
+  "device": "NVIDIA GeForce RTX 3060",
+  "torch": "2.6.0+cu124",
+  "cuda": "12.4",
+  "dtype": "torch.bfloat16",
+  "source": "e546c6c5305ca589091d3836947e2a8508b4b0ee",
+  "revision": "d7cfd3b8d184d7c8fed4210aeba9e1c967d45f2a",
+  "weight": "c34b2acf1274b2e7e2ccaf60b191e625a35da5416f1548dcd5b732f2aad1e717",
+  "periods": {
+    "old": {
+      "train": 478,
+      "train_extreme": 29,
+      "n": 188,
+      "extreme": 14
+    },
+    "next": {
+      "train": 652,
+      "train_extreme": 41,
+      "n": 90,
+      "extreme": 2
+    },
+    "2024Q4": {
+      "train": 133,
+      "train_extreme": 4,
+      "n": 66,
+      "extreme": 8
+    },
+    "2025Q1": {
+      "train": 213,
+      "train_extreme": 9,
+      "n": 81,
+      "extreme": 6
+    },
+    "2025Q2": {
+      "train": 291,
+      "train_extreme": 15,
+      "n": 98,
+      "extreme": 6
+    },
+    "2025Q3": {
+      "train": 380,
+      "train_extreme": 22,
+      "n": 82,
+      "extreme": 8
+    }
+  },
+  "peak_MiB": 1203.2,
+  "seconds": 293.4
+}

@@ -1,0 +1,13 @@
+numpy==1.26.4
+pandas==2.2.3
+scipy==1.15.2
+scikit-learn==1.6.1
+catboost==1.2.7
+xlrd==2.0.2
+safetensors==0.5.3
+huggingface_hub==0.30.1
+requests==2.32.3
+absl-py==2.2.1
+jaxtyping==0.2.38
+typeguard==2.13.3
+einops==0.8.1

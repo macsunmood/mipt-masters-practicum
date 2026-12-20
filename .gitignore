@@ -1,10 +1,39 @@
-# Python-generated files
+# Локальное окружение и кэш
+.venv/
+venv/
 __pycache__/
-*.py[oc]
-build/
-dist/
-wheels/
-*.egg-info
+*.py[cod]
+.ipynb_checkpoints/
+.ruff_cache/
+.pytest_cache/
+catboost_info/
+tabfm_cache/
 
-# Virtual environments
-.venv
+# Настройки разработчика
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+~$*
+
+# Материалы заказчика и локальные копии результатов
+*.xls
+*.xlsb
+*.xlsm
+*.xlsx
+!/result/predictions.xlsx
+*.zip
+*.7z
+*.rar
+*.bundle
+/data/
+/Концепции/
+
+# Веса исследовательской модели
+*.safetensors
+*.pt
+*.pth
